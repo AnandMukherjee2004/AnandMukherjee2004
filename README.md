@@ -1,6 +1,6 @@
 # Hi, I'm Anand 👋
 
-Full-stack developer building internal tools for a D2C health brand: a customer-support CRM, sales and ops dashboards, and the data pipelines behind them. I like turning messy business processes into simple software people actually use.
+Business System Analyst at [Frido](https://myfrido.com), building in-house software: a customer-support CRM, sales and ops dashboards, and the data pipelines behind them. I like turning messy business processes into simple software people actually use.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/anand-mukherjee-b9a46a1bb) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anandmukherjee2004@gmail.com) [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/anandmukherjee)
 
