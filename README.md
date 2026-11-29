@@ -21,7 +21,7 @@ Business System Analyst at [Frido](https://myfrido.com), building in-house softw
 ## Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnandMukherjee2004/AnandMukherjee2004/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnandMukherjee2004/AnandMukherjee2004/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/AnandMukherjee2004/AnandMukherjee2004/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnandMukherjee2004/AnandMukherjee2004/output/github-snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnandMukherjee2004/AnandMukherjee2004/output/github-snake.svg?v=2" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/AnandMukherjee2004/AnandMukherjee2004/output/github-snake.svg?v=2" />
 </picture>
